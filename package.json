@@ -1,0 +1,29 @@
+{
+  "name": "projeto.filmes",
+  "version": "1.0.0",
+  "description": "Catalogo de filmes utilizabdi tecnologia HTML e CSS para organizar dados dos filmes em uma tabela",
+  "keywords": [
+    "HTML",
+    "CSS",
+    "HTML-Semântico",
+    "tabela",
+    "filmes",
+    "lançamentos",
+    "cinema",
+    "acessibilidade"
+  ],
+  "homepage": "https://github.com/isabelle-leopoldo-create/catagolo2_filmes#readme",
+  "bugs": {
+    "url": "https://github.com/isabelle-leopoldo-create/catagolo2_filmes/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isabelle-leopoldo-create/catagolo2_filmes.git"
+  },
+  "license": "ISC",
+  "author": "Isabelle",
+  "main": " index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
