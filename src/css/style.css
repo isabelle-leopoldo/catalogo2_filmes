@@ -1,111 +1,97 @@
 @import url(./reset.css);
 @import url(./design_system.css);
 
-@import url(./reset.css);
-@import url(./desing_system.css);
 
-.header{
+.header {
     text-align: center;
-    background-color:  var(--cor-header);
+    background-color: var(--cor-header);
     color: var(--color-leter);
     font-size: 1.5rem;
     border-radius: 0 0 20px 20px;
-    height: 10vh;
-    
-
+    padding: 20px;
 }
 
-.h3{
+
+.main-content__heading {
     text-align: center;
     background-color: var(--color-h3);
     color: var(--color-leter);
-    font: 1rem;
-    height: 3vh;
-
-
-
-}
-
-.main_content{
-    
-    display: grid;
-    border-color: var(--color-main);
-    border: 1px solid ;
-    padding: 30px;
-    margin: 30px;
-    border-radius:  20px;
-}
-
-
- .main_content:hover {
-    box-shadow: 0 8px 24px var(--color-main);
-    transform: scale(0.97);}
-
-
-.table_filmes{
-    text-align: center;
-    justify-content: center;
-    border-collapse: collapse;
-    border-radius: 20px;
-
-}
-
-
-
-.table_filmes__title{
-    background-color: var(--color-title);
-    color: var(--color-leter);
-    font-size: 35px;
-  
-
-
-}
-
-
-.table_filmes__cabecalho{
-    border: 1px solid rgb(20, 55, 131);
-    background-color: var(--color-title);
-    color: var(--color-leter);
-    text-align: center;
-
-}
-
-
-.table_filmes tr td{
-    border: 1px solid var(--color-td-tr);
-    font-size: 20px;
+    font-size: 1.1rem;
+    padding: 10px;
+    margin-bottom: 20px;
     border-radius: 10px;
-   
-
 }
 
-.table_filmes__lançamento{
-    text-align: center;
-    justify-content: center;
-    border-collapse: collapse;
-    border-radius: 20px ;
 
+.main-content {
+    padding: 20px;
 }
-.container {
+
+
+.catalogo-section {
     display: grid;
-    border-color: var(--color-main);
-    border: 1px solid ;
+    border: 1px solid var(--color-main);
     padding: 30px;
-    margin: 30px;
+    margin: 30px 0;
     border-radius: 20px;
-    border-collapse: collapse;
+    overflow-x: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.catalogo-section:hover {
+    box-shadow: 0 8px 24px var(--color-main);
+    transform: scale(0.99);
 }
 
 
-.container:hover{
-    box-shadow: 0 8px 24px var(--color-main);
-    transform: scale(0.97);
-    }
+.table-filmes {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+    border-radius: 20px;
+}
 
+.table-filmes__title {
+    background-color: var(--color-title);
+    color: var(--color-leter);
+    font-size: 2rem;
+    padding: 15px;
+}
 
-
-.container tr td{
+.table-filmes__cabecalho {
     border: 1px solid rgb(20, 55, 131);
-    font-size: 20px;
+    background-color: var(--color-title);
+    color: var(--color-leter);
+    text-align: center;
+    padding: 12px;
+}
 
+.table-filmes__cell {
+    border: 1px solid var(--color-td-tr);
+    font-size: 1rem;
+    padding: 12px;
+    vertical-align: middle;
+}
+
+
+.table-filmes__poster {
+    width: 140px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.table-filmes__cast-list {
+    list-style-type: disc;
+    text-align: left;
+    padding-left: 20px;
+}
+
+
+.footer {
+    text-align: center;
+    background-color: var(--cor-header);
+    color: var(--color-leter);
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 20px 20px 0 0;
 }
