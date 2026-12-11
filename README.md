@@ -1,91 +1,96 @@
-# catalogo_de_filmes
-Catalogo de filmes em tabela
+# 🎬 Catálogo de Filmes
 
-🎬 Catálogo de Filmes 2026
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Acessibilidade](https://shields.io)
+![Metodologia BEM](https://shields.io)
 
-Uma aplicação web desenvolvida para exibir um catálogo interativo de filmes e lançamentos de 2026, reunindo informações detalhadas, pôsteres, trailers incorporados e sinopses narradas em áudio.
+## 1. Sobre o Projeto
 
-📋 Sobre o Projeto
+Este projeto foi desenvolvido como parte da minha jornada prática de aprendizado no curso de **Desenvolvimento de Sistemas**, com o objetivo de consolidar os fundamentos do desenvolvimento front-end moderno.
 
-O Catálogo de Filmes foi construído seguindo boas práticas de desenvolvimento front-end, organização de diretórios e versionamento. O objetivo é apresentar 3 filmes em destaque (Toy Story 5, Devoradores de Estrelas e Tipo Irmãs) e 1 grande lançamento (Homem-Aranha: Um Novo Dia), proporcionando uma experiência completa com recursos visuais e auditivos.
+A aplicação consiste em uma vitrine digital interativa de filmes e lançamentos, reunindo informações detalhadas, pôsteres, trailers incorporados e sinopses narradas em áudio. O catálogo apresenta 3 filmes em destaque (**Ursinho Pooh: O Dia dos Namorados**, **A Queda** e **Duna**) e 1 grande lançamento (**Cara-de-Barro**), projetado com foco em organização estrutural, código limpo, acessibilidade web e arquitetura CSS escalável.
 
-✨ Funcionalidades
+---
 
-Listagem Estruturada: Tabelas organizadas contendo pôster, título, data de lançamento, elenco/dubladores, sinopse escrita e período em cartaz.
+## 2. O que o Projeto Faz
 
-Multimídia Integrada: Players de vídeo (YouTube) para exibição dos trailers oficiais e players de áudio locais (.mp3 e .ogg) com a narração das sinopses geradas por Inteligência Artificial.
+A página organiza o acervo cinematográfico em duas seções principais (**Filmes em Alta 2026** e **Próximos Lançamentos**), oferecendo uma experiência completa de consulta:
 
-Acessibilidade e Semântica: Uso de tags semânticas do HTML5 (<header>, <main>, <table>, <thead>, <tbody>, <tfoot>), atributos scope e descrições aria-label para tecnologias assistivas.
+* **Listagem Estruturada:** Tabelas organizadas contendo pôster, título, data de lançamento, elenco/dubladores, sinopse escrita e período estimado em cartaz.
+* **Multimídia Integrada:** Players de vídeo embutidos (`<iframe>`) para assistir aos trailers diretamente na página e players de áudio locais (`.mp3`) com a narração das sinopses geradas por Inteligência Artificial.
+* **Organização de Diretórios:** Separação clara de responsabilidades entre marcação, estilos modulares e arquivos de mídia.
 
-Estilização Modular: CSS organizado com variáveis de Design System (:root), reset de estilos e nomenclatura baseada na metodologia BEM (Block, Element, Modifier).
+---
 
-🛠️ Tecnologias, Ferramentas e Links Utilizados
+## 3. Tecnologias, Ferramentas e Tomada de Decisão
 
-HTML5: Estruturação semântica e acessível do conteúdo.
+### Tecnologias e Ferramentas Utilizadas
+* **HTML5:** Estruturação semântica e acessível do conteúdo.
+* **CSS3:** Estilização modular dividida em `reset.css`, `design_system.css` (variáveis `:root`) e `style.css` com metodologia **BEM**.
+* **Node.js / NPM:** Inicialização e gerenciamento de metadados do projeto (`package.json`).
+* **Git & GitHub:** Controle de versão utilizando Commits Semânticos.
+* **Ferramentas de Apoio:** **The Movie Database (TMDb)** para consulta de dados e pôsteres (`.png`), **YouTube** para incorporação dos trailers, **Inteligência Artificial (Text-to-Speech)** para gerar a narração em áudio (`.mp3`) das sinopses e **Markdown Live Preview** para validar esta documentação.
 
-CSS3: Estilização modular, variáveis CSS e metodologia BEM.
+### Por que escolhi construir com base nativa?
+Optei por desenvolver este projeto utilizando **HTML5 e CSS3 puros**, sem depender de frameworks ou bibliotecas externas, por três motivos estratégicos:
+1. **Domínio dos Fundamentos:** Construir tabelas complexas, layouts e um sistema de design do zero garante entendimento real de como o navegador renderiza cada elemento.
+2. **Performance e Leveza:** Sem o peso de pacotes terceiros, o carregamento é instantâneo e o código permanece enxuto e fácil de auditar.
+3. **Manutenibilidade com BEM:** A combinação de variáveis CSS nativas com a nomenclatura **BEM (Block, Element, Modifier)** evita conflitos de especificidade e facilita futuras expansões no catálogo.
 
-Git & GitHub: Controle de versão utilizando Commits Semânticos (feat:, fix:, refactor:, style:, chore:).
+---
 
-Node.js / npm: Inicialização e gerenciamento de metadados do projeto (package.json).
+## 4. Boas Práticas (HTML Semântico e Acessibilidade)
 
-The Movie Database (TMDb): Consulta de dados oficiais, pôsteres, sinopses, datas e elenco das produções.
+A qualidade do código foi priorizada desde a estruturação da marcação até a experiência para usuários de tecnologias assistivas:
 
-Placehold: API utilizada para geração de imagens de marcação/layout durante o desenvolvimento.
+* **HTML5 Semântico:** Substituí marcações genéricas por tags com significado real para navegadores e motores de busca (SEO), como `<header>`, `<main>`, `<section>` e `<footer>`, além da `<meta name="description">` e hierarquia lógica de títulos (`<h1>` e `<h2>`).
+* **Tabelas Acessíveis:** Utilizei `<table>`, `<thead>`, `<tbody>` e o atributo `scope="col"` nos cabeçalhos (`<th>`) para associar corretamente cada coluna aos seus respectivos dados.
+* **Atributos `aria-label` e `alt`:** Adicionei descrições explícitas com `aria-label` nas seções, tabelas, players de vídeo (`<iframe>`) e controles de áudio (`<audio>`), além de textos alternativos (`alt`) descritivos em todos os pôsteres, garantindo navegação clara para leitores de tela.
 
-YouTube: Hospedagem e incorporação (<iframe>) dos trailers oficiais dos filmes.
+---
 
-Inteligência Artificial (Text-to-Speech): Ferramenta utilizada para transcrever e gerar a narração em áudio das sinopses.
+## 5. Estrutura de Diretórios e Como Executar Localmente
 
-Markdown Live Preview: Ferramenta utilizada para visualização e validação em tempo real da documentação em Markdown.
-
-📁 Estrutura de Diretórios
-
-catalogo-de-filmes/
-├── _DOC/
-│   └── proj_catalogo_filmes.txt   # Anotações, rascunhos e registros de apoio
+### Estrutura do Projeto
+```text
+CATALOGO2_FILMES/
 ├── src/
-│   ├── audio/                     # Arquivos de narração das sinopses (.mp3 / .ogg)
-│   ├── css/                       # Folhas de estilo modularizadas (reset, variáveis, BEM)
-│   ├── img/                       # Pôsteres dos filmes (.webp)
-│   └── index.html                 # Página principal da aplicação
-├── package.json                   # Configurações e metadados do projeto
-└── README.md                      # Documentação do projeto
+│   ├── audio/             # Arquivos de narração das sinopses (.mp3)
+│   ├── css/               # Folhas de estilo (reset.css, design_system.css, style.css)
+│   └── img/               # Pôsteres dos filmes (.png)
+├── index.html             # Página principal da aplicação
+├── package.json           # Configurações e metadados do projeto
+└── README.md              # Documentação do projeto
+```
 
+### Passo a Passo para Executar
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com
+   ```
+2. **Acesse a pasta e abra no VS Code:**
+   ```bash
+   cd nome-do-repositorio
+   ```
+3. **Instale a extensão Live Server no VS Code:**
+   * Clique no ícone de **Extensões** na barra lateral esquerda (ou pressione `Ctrl + Shift + X`).
+   * Pesquise por **Live Server** (de *Ritwick Dey*) e clique em **Install**.
+4. **Execute a aplicação:**
+   * Abra o arquivo `index.html` na raiz do projeto e clique em **"Go Live"** no canto inferior direito do VS Code (ou clique com o botão direito no código e escolha *"Open with Live Server"*).
 
-🚀 Como Baixar e Executar o Projeto Localmente
+### Convenção de Commits Utilizada
+* `feat:` Adição de novas funcionalidades ou conteúdos.
+* `fix:` Correção de bugs ou ajustes de estrutura e caminhos.
+* `refactor:` Refatoração de código sem alteração visual.
+* `style:` Ajustes de formatação e estilização CSS.
+* `chore:` Tarefas de manutenção, documentação e organização de arquivos.
 
-Siga os passos abaixo para rodar o projeto na sua máquina:
+---
 
-Clone o repositório:
+## 6. Contato
 
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
+Fique à vontade para entrar em contato, acompanhar minha evolução ou trocar ideias sobre desenvolvimento front-end:
 
-
-Acesse a pasta do projeto:
-
-cd nome-do-repositorio
-
-
-Verifique os arquivos:
-Certifique-se de que as pastas src/img e src/audio contêm as mídias referenciadas no arquivo index.html.
-
-Execute a aplicação:
-
-Opção 1 (Direto no navegador): Navegue até a pasta src/ e dê um duplo clique no arquivo index.html para abri-lo no seu navegador padrão.
-
-Opção 2 (Via VS Code Live Server): Abra a pasta do projeto no Visual Studio Code, clique com o botão direito sobre src/index.html e selecione "Open with Live Server".
-
-📌 Convenção de Commits
-
-Este projeto segue o padrão de Commits Semânticos:
-
-feat: Adição de novas funcionalidades ou conteúdos.
-
-fix: Correção de bugs ou ajustes de estrutura/caminhos.
-
-refactor: Refatoração de código sem alteração visual.
-
-style: Ajustes de formatação e estilização CSS.
-
-chore: Tarefas de manutenção, documentação e organização de arquivos.
+* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **GitHub:** [https://github.com](https://github.com)
